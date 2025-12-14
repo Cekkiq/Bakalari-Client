@@ -1,0 +1,110 @@
+/* src/renderer/src/components/Marks.css */
+
+.marks-container {
+  padding: 40px;
+  height: 100vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.marks-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.marks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.subject-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid var(--input-border); /* Minimalist border */
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s;
+}
+
+.subject-card:hover {
+  border-color: var(--text-secondary);
+}
+
+.subject-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--input-border);
+}
+
+.subject-name-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.subject-abbrev {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.subject-name {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.subject-average {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.marks-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mark-pill {
+  /* Very minimal pill */
+  background: transparent;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--text-primary);
+  border: 1px solid var(--input-border);
+  cursor: default;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.1s;
+}
+
+.mark-pill:hover {
+  background: var(--text-primary);
+  color: var(--bg-color);
+  border-color: var(--text-primary);
+}
+
+.mark-weight-indicator {
+  font-size: 8px;
+  opacity: 0.5;
+}
+
+.marks-loading, .marks-error {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  font-size: 14px;
+  color: var(--text-secondary);
+}

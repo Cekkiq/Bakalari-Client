@@ -1,0 +1,132 @@
+/* src/renderer/src/components/Komens.css */
+
+.komens-container {
+  padding: 40px;
+  height: 100vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.komens-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.komens-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--input-border);
+  padding-bottom: 1px;
+}
+
+.komens-tab {
+  background: transparent;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+  margin-bottom: -1px;
+}
+
+.komens-tab:hover {
+  color: var(--text-primary);
+}
+
+.komens-tab.active {
+  color: var(--input-focus-border);
+  border-bottom-color: var(--input-focus-border);
+}
+
+.komens-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 800px;
+}
+
+.komens-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid var(--input-border);
+  cursor: pointer;
+  transition: background-color 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.komens-card.unread {
+  border-left: 4px solid var(--input-focus-border);
+  background: rgba(0, 122, 255, 0.03);
+}
+
+.komens-card:hover {
+  background-color: rgba(0,0,0,0.02);
+}
+
+.komens-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.komens-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.komens-sender {
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.komens-subject {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.komens-date {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.komens-body {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--input-border);
+  animation: fadeIn 0.2s ease-out;
+}
+
+.komens-html {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-primary);
+}
+
+.komens-html p {
+  margin: 0 0 10px 0;
+}
+
+.komens-empty {
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 40px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .komens-card:hover {
+    background-color: rgba(255,255,255,0.03);
+  }
+}
